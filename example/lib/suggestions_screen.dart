@@ -5,7 +5,7 @@ import 'package:flutter_typeahead/flutter_typeahead.dart';
 class SuggestionsScreen extends StatefulWidget {
   final String? token;
 
-  SuggestionsScreen({Key key, this.token}) : super(key: key);
+  SuggestionsScreen({Key? key, this.token}) : super(key: key);
 
   @override
   _SuggestionsScreenState createState() => _SuggestionsScreenState();
